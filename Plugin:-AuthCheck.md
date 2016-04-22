@@ -4,7 +4,7 @@ The AuthCheck plugin ensures users with certain hostmasks cannot join the channe
 
 ## Configuration
 
-AuthCheck has a few configurative options, they are found in the configuration documentation in the sidebar.
+AuthCheck has a few configuration options, they are found in the configuration documentation in the sidebar.
 
 ## Commands
 
