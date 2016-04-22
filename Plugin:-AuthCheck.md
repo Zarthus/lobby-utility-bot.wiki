@@ -10,5 +10,5 @@ AuthCheck has a few configurative options, they are found in the configuration d
 
 All commands for AuthCheck are prefixed with 'authcheck', AuthCheck listens to the following options:
 
-'authcheck exempt <hostmask>' => temporarily exempt a hostmask from being kicked/banned.  
-'authcheck info' => Reply with information about the current configuration.
+`authcheck exempt <hostmask>`: temporarily exempt a hostmask from being kicked/banned.  
+`authcheck info`: Reply with information about the current configuration.
