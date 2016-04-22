@@ -1,0 +1,19 @@
+# Quotes
+
+The Quotes plugin stores memorable moments for later reviewing.
+
+## Configuration
+
+Quotes are stored in `conf/quotes.yaml`
+
+## Commands
+
+The following commands can be used:
+
+`addquote <quote>`: Store a new quote
+`quote [id]`: Review quote with [id], or retrieve a random quote.
+
+## Thanks
+
+Quotes is a Cinch plugin made by `caitlin` on GitHub, the original source can be found here:
+https://github.com/caitlin/cinch-quotes/blob/master/lib/cinch/plugins/quotes.rb
