@@ -10,7 +10,8 @@ Quotes are stored in `conf/quotes.yaml`
 
 The following commands can be used:
 
-`addquote <quote>`: Store a new quote
+`addquote <quote>`: Store a new quote, you must be registered or a channel op. (aliases: `quoteadd`)
+`delquote <quote id>`: Remove (or restore) a quote. Requires you to be channel op. (aliases: `quotedel`, `undelquote`, `quoteundel`)
 `quote [id]`: Review quote with [id], or retrieve a random quote.
 
 ## Thanks
