@@ -6,6 +6,8 @@ The Quotes plugin stores memorable moments for later reviewing.
 
 Quotes are stored in `conf/quotes.yaml`
 
+The option `plugin.quotes.url` exists to add a pointer to the webserver the quotes are publically visible on. An example of such project is available at [Zarthus/notaru-quotes](https://github.com/zarthus/notaru-quotes)
+
 ## Commands
 
 The following commands can be used:
