@@ -20,6 +20,8 @@ The following commands can be used:
 
 `quote [id]`: Review quote with [id], or retrieve a random quote.
 
+`quotes`: Return the number of quotes in the DB.
+
 ## Thanks
 
 Quotes is a Cinch plugin made by `caitlin` on GitHub, the original source can be found here:
