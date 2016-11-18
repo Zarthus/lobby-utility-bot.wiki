@@ -12,3 +12,5 @@ All commands for AuthCheck are prefixed with 'authcheck', AuthCheck listens to t
 
 - `authcheck exempt <hostmask>`: temporarily exempt a hostmask from being kicked/banned.  
 - `authcheck info`: Reply with information about the current configuration.
+
+Users can message the bot themselves with `/msg botname !authcheck bypass` to automatically bypass the restriction.
